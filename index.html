@@ -1,23 +1,345 @@
 <!DOCTYPE html>
-<html>
+<html lang="tr">
 <head>
-  <meta charset="UTF-8">
-  <title>Privacy Policy</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – LoopLife</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: #f5f7f6;
+      color: #1a2e2f;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #1a6b6e;
+      color: #fff;
+      padding: 40px 24px 32px;
+      text-align: center;
+    }
+    header h1 { font-size: 28px; font-weight: 800; letter-spacing: -0.5px; }
+    header p  { margin-top: 6px; font-size: 14px; opacity: 0.75; }
+
+    .lang-switch {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 16px;
+    }
+    .lang-switch a {
+      color: #fff;
+      opacity: 0.7;
+      font-size: 13px;
+      text-decoration: none;
+      border: 1px solid rgba(255,255,255,0.35);
+      padding: 4px 12px;
+      border-radius: 20px;
+      transition: opacity 0.2s;
+    }
+    .lang-switch a:hover, .lang-switch a.active { opacity: 1; border-color: #fff; }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    section { margin-bottom: 36px; }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #1a6b6e;
+      margin-bottom: 10px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #d0eae8;
+    }
+
+    p { margin-bottom: 10px; font-size: 15px; color: #2d4444; }
+
+    ul {
+      padding-left: 20px;
+      margin-bottom: 10px;
+    }
+    ul li { font-size: 15px; color: #2d4444; margin-bottom: 5px; }
+
+    .badge {
+      display: inline-block;
+      background: #e6f5f4;
+      color: #1a6b6e;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-right: 4px;
+    }
+
+    .warning-box {
+      background: #fff8e6;
+      border-left: 4px solid #f0a500;
+      padding: 14px 16px;
+      border-radius: 6px;
+      font-size: 14px;
+      color: #5a4200;
+      margin-bottom: 10px;
+    }
+
+    .contact-box {
+      background: #e6f5f4;
+      border-radius: 10px;
+      padding: 18px 20px;
+      font-size: 14px;
+      color: #1a3d3e;
+    }
+    .contact-box a { color: #1a6b6e; font-weight: 600; }
+
+    .divider {
+      border: none;
+      border-top: 2px solid #d0eae8;
+      margin: 48px 0 36px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: #7a9a9b;
+      padding-bottom: 32px;
+    }
+
+    /* English section hidden by default */
+    #en { display: none; }
+  </style>
 </head>
 <body>
-  <h1>Privacy Policy</h1>
 
-  <p>This app uses HealthKit step count data to provide activity insights and motivation features.</p>
+<header>
+  <h1>LoopLife</h1>
+  <p>Privacy Policy · Gizlilik Politikası</p>
+  <div class="lang-switch">
+    <a href="#" class="active" onclick="showLang('tr', this)">Türkçe</a>
+    <a href="#" onclick="showLang('en', this)">English</a>
+  </div>
+</header>
 
-  <p>We do NOT use your health data for advertising, marketing, or share it with third parties.</p>
+<main>
 
-  <p>Your data is securely handled and used only داخل the app.</p>
+<!-- ───────────────── TÜRKÇE ───────────────── -->
+<div id="tr">
 
-  <h2>Health Data</h2>
-  <p>We access step count data via Apple HealthKit.</p>
-  <p>This data is used only for personal insights.</p>
-  <p>We do not store or share this data externally.</p>
+  <section>
+    <h2>1. Genel Bilgi</h2>
+    <p>Bu Gizlilik Politikası, <strong>LoopLife</strong> uygulamasının kişisel verilerinizi nasıl topladığını, kullandığını ve koruduğunu açıklamaktadır. Uygulamayı kullanarak bu politikayı kabul etmiş sayılırsınız.</p>
+    <p><strong>Son güncelleme:</strong> 23 Mart 2026</p>
+  </section>
 
-  <p>Contact: your@email.com</p>
+  <section>
+    <h2>2. Toplanan Veriler</h2>
+    <p>LoopLife, aşağıdaki verileri toplamaktadır:</p>
+    <ul>
+      <li><span class="badge">Hesap</span> Ad, e-posta adresi, şifre (şifrelenmiş olarak saklanır)</li>
+      <li><span class="badge">Profil</span> Doğum tarihi, diyabet tipi, diyabet süresi (isteğe bağlı)</li>
+      <li><span class="badge">Sağlık</span> Yemek adı, öğün tipi, insülin dozu, öğün öncesi/sonrası kan şekeri değerleri</li>
+      <li><span class="badge">Aktivite</span> Günlük adım sayısı</li>
+      <li><span class="badge">Konum</span> IP adresinden yaklaşık ülke bilgisi (kesin konum verisi toplanmamaktadır)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. Apple HealthKit</h2>
+    <p>iOS cihazlarda, adım sayısı verisi <strong>Apple HealthKit</strong>'ten okunabilir. Bu erişim yalnızca adım takibi amacıyla kullanılır.</p>
+    <ul>
+      <li>HealthKit verisi <strong>yalnızca okunur</strong>; HealthKit'e herhangi bir veri yazılmaz.</li>
+      <li>HealthKit'ten elde edilen sağlık verileri üçüncü taraflarla paylaşılmaz.</li>
+      <li>Bu veriler reklam, pazarlama veya profil oluşturma amacıyla kullanılmaz.</li>
+      <li>İzni dilediğiniz zaman iOS Ayarlar → Sağlık → Veri Erişimi bölümünden kaldırabilirsiniz.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. Verilerin Kullanım Amacı</h2>
+    <ul>
+      <li>Kişisel sağlık takibi ve günlük hedeflerin izlenmesi</li>
+      <li>Topluluk istatistikleri (veriler anonim ve toplu hâlde kullanılır; kimlik bilgisi içermez)</li>
+      <li>Uygulama içi bildirimler (öğün hatırlatıcıları, adım hedefi bildirimleri)</li>
+    </ul>
+    <div class="warning-box">
+      ⚠️ <strong>Tıbbi Sorumluluk Reddi:</strong> LoopLife bir tıbbi cihaz değildir. Uygulama tıbbi tavsiye, teşhis veya tedavi sunmaz. Tüm içerik yalnızca kişisel takip amaçlıdır. Sağlık kararları için mutlaka bir sağlık profesyoneline danışınız.
+    </div>
+  </section>
+
+  <section>
+    <h2>5. Veri Paylaşımı ve Satışı</h2>
+    <p>Kişisel verileriniz <strong>hiçbir koşulda</strong> üçüncü taraflara satılmaz, kiralanmaz veya reklam amaçlı paylaşılmaz.</p>
+    <p>Yalnızca aşağıdaki teknik altyapı sağlayıcılarıyla çalışılmaktadır:</p>
+    <ul>
+      <li><strong>Railway</strong> — Sunucu altyapısı (verileriniz Railway veri merkezlerinde saklanır)</li>
+      <li><strong>Expo / React Native</strong> — Mobil uygulama platformu</li>
+      <li><strong>Apple HealthKit</strong> — iOS adım verisi kaynağı (veri paylaşımı yapılmaz)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>6. Veri Güvenliği</h2>
+    <ul>
+      <li>Tüm iletişim HTTPS ile şifrelenmektedir.</li>
+      <li>Şifreler bcrypt algoritmasıyla hashlenerek saklanır; düz metin olarak tutulmaz.</li>
+      <li>Kimlik doğrulama JWT token'larıyla sağlanır; tokenlar cihazda güvenli depolama alanında (SecureStore) saklanır.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>7. Veri Saklama ve Hesap Silme</h2>
+    <p>Verileriniz hesabınız aktif olduğu sürece saklanır. Hesabınızı <strong>Profil → Hesabı Sil</strong> seçeneğiyle kalıcı olarak silebilirsiniz. Hesap silme işlemi geri alınamaz; tüm kişisel veriler ve kayıtlar kalıcı olarak silinir.</p>
+  </section>
+
+  <section>
+    <h2>8. Push Bildirimleri</h2>
+    <p>Uygulama; öğün hatırlatıcıları, adım hedefi bildirimleri ve günlük özet bildirimleri gönderebilir. Bildirimlere iOS Ayarlar → Bildirimler bölümünden izin verebilir veya iptal edebilirsiniz.</p>
+  </section>
+
+  <section>
+    <h2>9. Çocukların Gizliliği</h2>
+    <p>LoopLife, 13 yaşın altındaki bireylerden bilerek kişisel veri toplamaz. 13 yaşın altındaki kullanıcıların uygulamayı kullanması ebeveyn veya yasal vasi iznine tabidir. Bu tür bir kullanım tespit edilmesi hâlinde ilgili veriler derhal silinir.</p>
+  </section>
+
+  <section>
+    <h2>10. KVKK Uyumu</h2>
+    <p>6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında kişisel verilerinize ilişkin haklarınız şunlardır: verilerinizin işlenip işlenmediğini öğrenme, yanlış verilerin düzeltilmesini isteme ve verilerinizin silinmesini talep etme. Bu haklarınızı kullanmak için aşağıdaki iletişim adresine başvurabilirsiniz.</p>
+  </section>
+
+  <section>
+    <h2>11. Politika Değişiklikleri</h2>
+    <p>Bu politika güncellendiğinde yeni sürüm bu sayfada yayımlanır ve "Son güncelleme" tarihi değiştirilir. Önemli değişikliklerde uygulama içi bildirim gönderilebilir.</p>
+  </section>
+
+  <section>
+    <h2>12. İletişim</h2>
+    <div class="contact-box">
+      Gizlilik politikasıyla ilgili sorularınız için:<br /><br />
+      <strong>E-posta:</strong> <a href="mailto:looplife.app@gmail.com">looplife.app@gmail.com</a>
+    </div>
+  </section>
+
+</div>
+
+<!-- ───────────────── ENGLISH ───────────────── -->
+<div id="en">
+
+  <section>
+    <h2>1. Overview</h2>
+    <p>This Privacy Policy explains how <strong>LoopLife</strong> collects, uses, and protects your personal data. By using the app, you agree to this policy.</p>
+    <p><strong>Last updated:</strong> March 23, 2026</p>
+  </section>
+
+  <section>
+    <h2>2. Data We Collect</h2>
+    <p>LoopLife collects the following data:</p>
+    <ul>
+      <li><span class="badge">Account</span> Name, email address, password (stored encrypted)</li>
+      <li><span class="badge">Profile</span> Date of birth, diabetes type, years with diabetes (optional)</li>
+      <li><span class="badge">Health</span> Food name, meal type, insulin dose, pre/post-meal blood glucose values</li>
+      <li><span class="badge">Activity</span> Daily step count</li>
+      <li><span class="badge">Location</span> Approximate country derived from IP address (no precise GPS location is collected)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. Apple HealthKit</h2>
+    <p>On iOS devices, step count data may be read from <strong>Apple HealthKit</strong>. This access is used solely for step tracking.</p>
+    <ul>
+      <li>HealthKit data is <strong>read-only</strong>; no data is written back to HealthKit.</li>
+      <li>Health data obtained from HealthKit is never shared with third parties.</li>
+      <li>This data is not used for advertising, marketing, or user profiling.</li>
+      <li>You can revoke access at any time via iOS Settings → Health → Data Access.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. How We Use Your Data</h2>
+    <ul>
+      <li>Personal health tracking and daily goal monitoring</li>
+      <li>Community statistics (data is used in anonymous, aggregated form only — no personal identifiers)</li>
+      <li>In-app notifications (meal reminders, step goal alerts)</li>
+    </ul>
+    <div class="warning-box">
+      ⚠️ <strong>Medical Disclaimer:</strong> LoopLife is not a medical device. The app does not provide medical advice, diagnosis, or treatment. All content is for personal tracking purposes only. Please consult a qualified healthcare professional for any medical decisions.
+    </div>
+  </section>
+
+  <section>
+    <h2>5. Data Sharing and Sale</h2>
+    <p>Your personal data is <strong>never</strong> sold, rented, or shared with third parties for advertising purposes.</p>
+    <p>We work only with the following infrastructure providers:</p>
+    <ul>
+      <li><strong>Railway</strong> — Server infrastructure (your data is stored in Railway data centers)</li>
+      <li><strong>Expo / React Native</strong> — Mobile app platform</li>
+      <li><strong>Apple HealthKit</strong> — iOS step data source (no data is shared)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>6. Data Security</h2>
+    <ul>
+      <li>All communication is encrypted via HTTPS.</li>
+      <li>Passwords are hashed using the bcrypt algorithm and never stored in plain text.</li>
+      <li>Authentication is handled via JWT tokens stored in the device's secure storage (SecureStore).</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>7. Data Retention and Account Deletion</h2>
+    <p>Your data is retained for as long as your account is active. You can permanently delete your account via <strong>Profile → Delete Account</strong>. This action is irreversible; all personal data and records will be permanently removed.</p>
+  </section>
+
+  <section>
+    <h2>8. Push Notifications</h2>
+    <p>The app may send meal reminders, step goal alerts, and daily summary notifications. You can grant or revoke notification permission via iOS Settings → Notifications.</p>
+  </section>
+
+  <section>
+    <h2>9. Children's Privacy</h2>
+    <p>LoopLife does not knowingly collect personal data from individuals under the age of 13. Use by users under 13 requires parental or legal guardian consent. If such use is detected, the relevant data will be deleted immediately.</p>
+  </section>
+
+  <section>
+    <h2>10. GDPR (EU Users)</h2>
+    <p>If you are located in the European Union, you have the right to access, correct, or request deletion of your personal data at any time. To exercise these rights, please contact us using the information below.</p>
+  </section>
+
+  <section>
+    <h2>11. Policy Changes</h2>
+    <p>When this policy is updated, the new version will be published on this page with a revised "Last updated" date. In the event of significant changes, an in-app notification may be displayed.</p>
+  </section>
+
+  <section>
+    <h2>12. Contact</h2>
+    <div class="contact-box">
+      For questions about this privacy policy:<br /><br />
+      <strong>Email:</strong> <a href="mailto:looplife.app@gmail.com">looplife.app@gmail.com</a>
+    </div>
+  </section>
+
+</div>
+
+<hr class="divider" />
+<footer>
+  &copy; 2026 LoopLife &nbsp;·&nbsp; <a href="https://batukaraca.github.io/privacy-policy/" style="color:#7a9a9b;">batukaraca.github.io/privacy-policy</a>
+</footer>
+
+</main>
+
+<script>
+  function showLang(lang, el) {
+    document.getElementById('tr').style.display = lang === 'tr' ? 'block' : 'none';
+    document.getElementById('en').style.display = lang === 'en' ? 'block' : 'none';
+    document.querySelectorAll('.lang-switch a').forEach(a => a.classList.remove('active'));
+    el.classList.add('active');
+    return false;
+  }
+</script>
+
 </body>
 </html>
